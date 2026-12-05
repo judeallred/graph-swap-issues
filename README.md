@@ -6,7 +6,7 @@ The graph-swap source code lives in a separate repository. This one holds no cod
 
 ## Filing an issue
 
-[Open a new issue](https://github.com/judeallred/graph-swap-issues/issues/new). Search the [existing issues](https://github.com/judeallred/graph-swap-issues/issues) first, and add to one that already describes your problem rather than opening a duplicate.
+[Open a new issue](https://github.com/judeallred/graph-swap-issues/issues/new?template=feedback.yml). Search the [existing issues](https://github.com/judeallred/graph-swap-issues/issues) first, and add to one that already describes your problem rather than opening a duplicate.
 
 A good bug report says:
 

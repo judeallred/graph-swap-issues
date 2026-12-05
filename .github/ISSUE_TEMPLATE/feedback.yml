@@ -1,0 +1,65 @@
+name: Feedback or bug report
+description: Tell us what went wrong, or what would make graph-swap better.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to write this up! Every report helps make graph-swap better.
+
+        A few quick tips: fill in what you can and skip what you can't. **Never paste a seed phrase or private key.** If you found a security problem that could put funds at risk, don't describe it here; just say you have a security report and ask for a private contact.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of feedback is this?
+      options:
+        - Something isn't working (bug)
+        - An idea or feature request
+        - A question
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what you saw, including the exact text of any error message. For an idea, describe what you were trying to do.
+      placeholder: I tried to swap 10 XCH for wUSDC and the quote spinner never stopped.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      placeholder: I expected to see a quote within a few seconds.
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The steps, in order, that lead to the problem. For a swap, include the pair and the amount.
+      placeholder: |
+        1. Open the Swap tab
+        2. Pick XCH → wUSDC
+        3. Enter 10
+        4. ...
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: Chrome 131 on macOS, Safari on iPhone 15, ...
+  - type: input
+    id: wallet
+    attributes:
+      label: Wallet
+      description: Which wallet, its version, and whether it was connected at the time.
+      placeholder: Sage 0.12, connected / Chia Cloud Wallet / not connected
+  - type: input
+    id: status
+    attributes:
+      label: Status bar
+      description: Optional. The colour of the dot at the bottom left of the page, and the "gen" number at the bottom right.
+      placeholder: Green, gen 1234
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or recordings
+      description: Optional. Drag and drop images or videos here.
